@@ -1,3 +1,3 @@
 # Explicación del proyecto
 
-Aquí vendrá la explicación del proyecto
+Aquí vendrá la definición del proyecto
